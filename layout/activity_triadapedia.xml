@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="#1a1a2e">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/map_bg"
+        android:scaleType="centerCrop"
+        android:alpha="0.3" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#AA000000" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:padding="24dp">
+
+            <com.myname.trianglerotator.OutlineTextView
+                android:layout_width="408dp"
+                android:layout_height="104dp"
+                android:layout_marginVertical="40dp"
+                android:layout_marginBottom="32dp"
+                android:gravity="center"
+                android:shadowColor="#FFFFFF"
+                android:shadowDx="0"
+                android:shadowDy="0"
+                android:shadowRadius="20"
+                android:text="TRIADапедия"
+                android:textColor="#850000"
+                android:textSize="55sp"
+                android:textStyle="bold"
+                app:outlineColor="#FFFFFF"
+                app:outlineWidth="1" />
+
+            <Button
+                android:id="@+id/btnRules"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Основные правила треугольного боя"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:padding="20dp"
+                android:backgroundTint="#D32F2F"
+                android:layout_marginBottom="12dp"
+                android:textAllCaps="false" />
+
+            <Button
+                android:id="@+id/btnHealthShields"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Здоровье и щиты"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:padding="20dp"
+                android:backgroundTint="#C2185B"
+                android:layout_marginBottom="12dp"
+                android:textAllCaps="false" />
+
+            <Button
+                android:id="@+id/btnStats"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Характеристики"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:padding="20dp"
+                android:backgroundTint="#512DA8"
+                android:layout_marginBottom="12dp"
+                android:textAllCaps="false" />
+
+            <Button
+                android:id="@+id/btnMap"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Карта уровня"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:padding="20dp"
+                android:backgroundTint="#303F9F"
+                android:layout_marginBottom="12dp"
+                android:textAllCaps="false" />
+
+            <Button
+                android:id="@+id/btnCards"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Карты"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:padding="20dp"
+                android:backgroundTint="#1976D2"
+                android:layout_marginBottom="12dp"
+                android:textAllCaps="false" />
+
+            <Button
+                android:id="@+id/btnEffects"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Эффекты карт"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:padding="20dp"
+                android:backgroundTint="#0288D1"
+                android:layout_marginBottom="12dp"
+                android:textAllCaps="false" />
+
+            <Button
+                android:id="@+id/btnDifficulty"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Уровни сложности"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:padding="20dp"
+                android:backgroundTint="#0097A7"
+                android:layout_marginBottom="12dp"
+                android:textAllCaps="false" />
+
+            <Button
+                android:id="@+id/btnEnemies"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Типы врагов"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:padding="20dp"
+                android:backgroundTint="#00796B"
+                android:layout_marginBottom="12dp"
+                android:textAllCaps="false" />
+
+            <Button
+                android:id="@+id/btnCheats"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Читы"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:padding="20dp"
+                android:backgroundTint="#388E3C"
+                android:layout_marginBottom="32dp"
+                android:textAllCaps="false" />
+
+            <Button
+                android:id="@+id/btnBack"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="← Назад в меню"
+                android:textColor="#CCCCCC"
+                android:backgroundTint="#444444"
+                android:padding="16dp" />
+
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

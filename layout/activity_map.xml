@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipChildren="false"
+    android:clipToPadding="false">
+
+    <!-- Фон карты -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/map_bg"
+        android:scaleType="centerCrop" />
+
+    <!-- Затемнение поверх фона -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#88000000" />
+
+    <!-- === ОСНОВНОЙ БЛОК (центрирован, с отступом под камеру) === -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_gravity="center"
+        android:paddingTop="48dp"
+        android:paddingBottom="48dp"
+        android:paddingHorizontal="16dp"
+        android:clipChildren="false"
+        android:clipToPadding="false">
+
+        <!-- Заголовок -->
+        <TextView
+            android:id="@+id/tvMapProgress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Этаж 1 / 15"
+            android:textColor="#FFD500"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"
+            android:shadowColor="#000000"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="4" />
+
+        <!-- Этаж +2 (самый верхний, тусклый) -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:clipChildren="false"
+            android:clipToPadding="false">
+            <FrameLayout
+                android:id="@+id/floorPlus2Container"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:alpha="0.35"
+                android:clipChildren="false"
+                android:clipToPadding="false" />
+        </FrameLayout>
+
+        <!-- Этаж +1 (следующий, средний) -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:layout_marginTop="8dp"
+            android:clipChildren="false"
+            android:clipToPadding="false">
+            <FrameLayout
+                android:id="@+id/floorPlus1Container"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:alpha="0.7"
+                android:clipChildren="false"
+                android:clipToPadding="false" />
+        </FrameLayout>
+
+        <!-- Текущий этаж (яркий, увеличенный для пульсации) -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:layout_marginTop="8dp"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:padding="16dp">
+            <FrameLayout
+                android:id="@+id/floorCurrentContainer"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clipChildren="false"
+                android:clipToPadding="false" />
+        </FrameLayout>
+
+    </LinearLayout>
+
+    <!-- Слой для пунктирных линий (поверх всего) -->
+    <com.myname.trianglerotator.screens.MapLinesView
+        android:id="@+id/mapLinesView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</FrameLayout>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1a1a2e">
+
+    <!-- Фон карты (используем тот же, что и на карте) -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/map_bg"
+        android:scaleType="centerCrop"
+        android:alpha="0.6" />
+
+    <!-- Затемнение -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#AA000000" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="32dp">
+
+        <!-- Заголовок -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⛺ ОТДЫХ"
+            android:textColor="#FFD700"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp"
+            android:shadowColor="#000000"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="4" />
+
+        <!-- Квадратная иллюстрация -->
+        <ImageView
+            android:id="@+id/ivRestIllustration"
+            android:layout_width="280dp"
+            android:layout_height="280dp"
+            android:scaleType="centerCrop"
+            android:background="#22FFFFFF"
+            android:padding="4dp" />
+
+        <!-- Текст события -->
+        <TextView
+            android:id="@+id/tvRestDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="..."
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="32dp"
+            android:lineSpacingExtra="4dp" />
+
+        <!-- Кнопка лечения -->
+        <Button
+            android:id="@+id/btnHeal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="❤️‍🩹 Лечение - 20%"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:padding="16dp"
+            android:backgroundTint="#2E7D32" />
+
+        <!-- Кнопка пропуска (опционально) -->
+        <Button
+            android:id="@+id/btnSkip"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Пропустить"
+            android:textSize="14sp"
+            android:textColor="#CCCCCC"
+            android:backgroundTint="#444444"
+            android:layout_marginTop="8dp" />
+
+    </LinearLayout>
+</FrameLayout>

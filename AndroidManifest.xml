@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TriangleRotator"
+        tools:targetApi="31">
+
+        <!-- Главное меню (точка входа) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Экраны игры -->
+        <activity android:name=".screens.CharacterSelectActivity" />
+        <activity android:name=".screens.MapActivity" />
+        <activity android:name=".screens.BattleActivity" />
+        <activity android:name=".screens.BattleLogActivity" />
+        <activity android:name=".screens.InventoryActivity" />
+        <activity android:name=".screens.CardListActivity" />
+        <activity android:name=".screens.SettingsActivity" />
+        <activity android:name=".screens.TriadapediaActivity" />
+        <activity android:name=".screens.TriadapediaSectionActivity" />
+        <activity android:name=".screens.DifficultySelectActivity" />
+        <activity android:name=".screens.RewardSelectActivity" />
+
+        <!-- События на карте -->
+        <activity android:name=".screens.RestEventActivity" />
+        <activity android:name=".screens.ShopActivity" />
+        <activity android:name=".screens.ShopBuyActivity" />
+        <activity android:name=".screens.RandomEventActivity" />
+        <activity android:name=".screens.ShopSellActivity" />
+        <activity android:name=".screens.StatUpgradeActivity" />
+
+        <activity android:name=".screens.TriadapediaRulesActivity" />
+        <activity android:name=".screens.TriadapediaHealthActivity" />
+        <activity android:name=".screens.TriadapediaStatsActivity" />
+        <activity android:name=".screens.TriadapediaMapActivity" />
+        <activity android:name=".screens.TriadapediaCardsActivity" />
+        <activity android:name=".screens.TriadapediaEffectsActivity" />
+        <activity android:name=".screens.TriadapediaDifficultyActivity" />
+        <activity android:name=".screens.TriadapediaEnemiesActivity" />
+
+
+    </application>
+
+</manifest>

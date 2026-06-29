@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- GIF-фон (на заднем плане) -->
+    <ImageView
+        android:id="@+id/gifBackground"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:contentDescription="Фоновая анимация" />
+
+    <!-- Затемняющий оверлей (чтобы кнопки были читаемыми) -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#88000000" />
+
+    <!-- Контент меню (поверх фона) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="32dp">
+
+        <!-- Заголовок игры -->
+        <com.myname.trianglerotator.OutlineTextView
+            android:id="@+id/tvGameTitle"
+            android:layout_width="374dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/cattedrale"
+            android:gravity="center"
+            android:shadowColor="#FFFFFF"
+            android:shadowDx="0"
+            android:shadowDy="0"
+            android:shadowRadius="20"
+            android:text="Triada"
+            android:textColor="#560000"
+            android:textSize="90sp"
+            android:textStyle="bold"
+            app:outlineColor="#FFFFFF"
+            app:outlineWidth="00" />
+        <!-- Кнопка ИГРАТЬ -->
+        <Button
+            android:id="@+id/btnPlay"
+            android:fontFamily="@font/tlheader"
+            android:layout_width="200dp"
+            android:layout_height="70dp"
+            android:layout_marginBottom="16dp"
+            android:textColor="#FFFFFF"
+            android:text="Играть"
+            android:backgroundTint="#560000"
+            android:textSize="22sp" />
+
+        <!-- Кнопка СПИСОК КАРТ -->
+        <Button
+            android:id="@+id/btnCardList"
+            android:layout_width="200dp"
+            android:layout_height="60dp"
+            android:layout_marginBottom="16dp"
+            android:text="Triadaпедия"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#560000"
+            android:textSize="18sp" />
+
+        <!-- Кнопка НАСТРОЙКИ -->
+        <Button
+            android:id="@+id/btnSettings"
+            android:layout_width="200dp"
+            android:layout_height="60dp"
+            android:layout_marginBottom="16dp"
+            android:text="Настройки"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#560000"
+            android:textSize="18sp" />
+
+        <!-- Кнопка ВЫХОД -->
+        <Button
+            android:id="@+id/btnExit"
+            android:layout_width="110dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="00dp"
+            android:backgroundTint="#383838"
+            android:textColor="#FFFFFF"
+            android:text="Выход"
+            android:textSize="16sp" />
+    </LinearLayout>
+</FrameLayout>
